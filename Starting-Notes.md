@@ -7,7 +7,7 @@ _(for a district computer, you'll have to ask someone with special Install privi
 
 Start Blender, and at the first popup window, choose **New File > Sculpting**. 
 
-First, Even if you want to jump right in and start sculpting something, spend a little time first either working through the first steps in the manual at:
+Even if you want to jump right in and start sculpting something, spend a little time first either working through the first steps in the manual at:
 
 [Blender Manual](https://docs.blender.org/manual/en/2.80/)
 
