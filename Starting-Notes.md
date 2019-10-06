@@ -6,7 +6,7 @@ You can then start Blender, and at the first popup window, choose **New File > S
 
 [Blender Manual](https://docs.blender.org/manual/en/2.80/)
 
-_(there's also a link to the manual on the first popup window Getting Started > Manual) _
+_(there's also a link to the manual on the first popup window Getting Started > Manual)_
 
 or watching these videos, so that you can learn where the many tools are, and how to move your view:
 
