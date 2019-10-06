@@ -1,6 +1,6 @@
 Download Blender from here: [Blender](https://www.blender.org/download/), and install.
 
-_(For a district computer, you'll have to ask someone with special Install privileges to install it)_
+_(for a district computer, you'll have to ask someone with special Install privileges to install it)_
 
 You can then start Blender, and at the first popup window, choose **New File > Sculpting**. Even if you want to jump right in and start sculpting something, spend a little time first either skimming the manual at:
 
