@@ -3,7 +3,7 @@ To get an idea of what sculpting in Blender looks like, skim Blender's sculpting
 
 Download Blender from here: [Blender](https://www.blender.org/download/), and install.
 
-_(for a district computer, you'll have to ask someone with special Install privileges to install it)_
+_(for a district computer, you'll have to ask someone with Administrator privileges to install it)_
 
 Start Blender, and at the first popup window, choose **New File > Sculpting**. 
 
