@@ -1,5 +1,5 @@
 To get an idea of what sculpting in Blender looks like, skim Blender's sculpting how-to video on YouTube:
-[Sculpting](https://www.youtube.com/watch?v=8XyIYRW_2xk&list=PLa1F2ddGya_-UvuAqHAksYnB0qL9yWDO6&index=3)
+[SCULPT - Blender Fundamentals](https://www.youtube.com/watch?v=TAGWu08oWAM)
 
 Download Blender from here: [Blender](https://www.blender.org/download/), and install.
 
@@ -7,7 +7,7 @@ _(for a district computer, you'll have to ask someone with special Install privi
 
 Start Blender, and at the first popup window, choose **New File > Sculpting**. 
 
-Even if you want to jump right in and start sculpting something, spend a little time first either working through the first steps in the manual at:
+Even if you want to jump right in and start sculpting something, spend a little time first - either working through the first steps in the manual at:
 
 [Blender Manual](https://docs.blender.org/manual/en/2.80/)
 
@@ -22,6 +22,6 @@ or working through these videos, so that you can learn where the many tools are,
 [Interface Overview](https://www.youtube.com/watch?v=8XyIYRW_2xk&list=PLa1F2ddGya_-UvuAqHAksYnB0qL9yWDO6&index=3)
 
 and then for sculpting, you can go back and work through the sculpting video (and it should make a lot more sense now):
+[SCULPT](https://www.youtube.com/watch?v=TAGWu08oWAM&list=PLa1F2ddGya_-UvuAqHAksYnB0qL9yWDO6&index=42)
 
-[Sculpting](https://www.youtube.com/watch?v=8XyIYRW_2xk&list=PLa1F2ddGya_-UvuAqHAksYnB0qL9yWDO6&index=3)
 
